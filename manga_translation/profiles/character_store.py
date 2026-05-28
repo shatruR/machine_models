@@ -13,6 +13,97 @@ from profiles.archetypes import get_archetype
 
 # Dr. Stone seed profiles — bootstrapped manually, refined by oracle over time
 DR_STONE_PROFILES = [
+    # --- Early village cast (vol 1-3, Stone Wars era) ---
+    {
+        "character_id": "dr_stone_yuzuriha",
+        "series_id":    SERIES_ID,
+        "name_jp":      "ゆずりは",
+        "name_en":      "Yuzuriha",
+        "archetype_id": "cheerful_support",
+        "register_base": "casual_warm",
+        "register_range": "casual_warm,formal",
+        "dialect":       "standard",
+        "pronoun_jp":    "watashi",
+        "speech_tics":   json.dumps({
+            "patterns": ["emotional expressiveness", "concern for others foregrounded",
+                         "softens conflict between characters"],
+            "never": ["aggression", "dismissal"]
+        }),
+        "arc_state":     "initial",
+        "first_chapter": 1,
+    },
+    {
+        "character_id": "dr_stone_kinro",
+        "series_id":    SERIES_ID,
+        "name_jp":      "キンロウ",
+        "name_en":      "Kinro",
+        "archetype_id": "noble_warrior",
+        "register_base": "formal",
+        "register_range": "formal,formal",
+        "dialect":       "standard",
+        "pronoun_jp":    "watashi",
+        "speech_tics":   json.dumps({
+            "patterns": ["rule-first reasoning", "duty over emotion",
+                         "stiff even in casual contexts", "never uses contractions"],
+            "never": ["slang", "casual address", "jokes"]
+        }),
+        "arc_state":     "initial",
+        "first_chapter": 3,
+    },
+    {
+        "character_id": "dr_stone_ginro",
+        "series_id":    SERIES_ID,
+        "name_jp":      "ギンロウ",
+        "name_en":      "Ginro",
+        "archetype_id": "cheerful_support",
+        "register_base": "casual",
+        "register_range": "casual,rough",
+        "dialect":       "standard",
+        "pronoun_jp":    "ore",
+        "speech_tics":   json.dumps({
+            "patterns": ["cowardice masked as bravado", "immediate reversal when scared",
+                         "follows Kinro's speech patterns then breaks from them for comedy"],
+            "never": ["genuine heroism without being called out later"]
+        }),
+        "arc_state":     "initial",
+        "first_chapter": 3,
+    },
+    {
+        "character_id": "dr_stone_magma",
+        "series_id":    SERIES_ID,
+        "name_jp":      "マグマ",
+        "name_en":      "Magma",
+        "archetype_id": "rough_young_male",
+        "register_base": "rough",
+        "register_range": "rough,rough",
+        "dialect":       "standard",
+        "pronoun_jp":    "ore",
+        "speech_tics":   json.dumps({
+            "patterns": ["dominance assertion in every line", "contempt for science/weakness",
+                         "short declarative threats"],
+            "never": ["deference", "uncertainty", "complex sentences"]
+        }),
+        "arc_state":     "initial",
+        "first_chapter": 4,
+    },
+    {
+        "character_id": "dr_stone_kaseki",
+        "series_id":    SERIES_ID,
+        "name_jp":      "カセキ",
+        "name_en":      "Kaseki",
+        "archetype_id": "wise_elder",
+        "register_base": "archaic_formal",
+        "register_range": "archaic_formal,casual_warm",
+        "dialect":       "archaic",
+        "pronoun_jp":    "washi",
+        "speech_tics":   json.dumps({
+            "patterns": ["craft pride foremost", "emotional when talking about artisanship",
+                         "archaic patterns soften when excited about a new creation"],
+        }),
+        "arc_state":     "initial",
+        "first_chapter": 5,
+    },
+]
     {
         "character_id": "dr_stone_senku",
         "series_id":    SERIES_ID,
